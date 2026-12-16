@@ -1,0 +1,213 @@
+<!-- DRAFT for review by a licensed attorney. Not legal advice. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy · Decidaily</title>
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <header>
+    <p class="brand">Decidaily</p>
+    <nav>
+      <a href="../">Home</a>
+      <a aria-current="page" href="../privacy/">Privacy</a>
+      <a href="../consumer-health-data-server-on/">Consumer health data</a>
+      <a href="../delete-account/">Delete account</a>
+      <a href="../terms/">Terms</a>
+    </nav>
+    <div class="banner">DRAFT FOR REVIEW BY A LICENSED ATTORNEY. THIS IS NOT LEGAL ADVICE. These pages may be incomplete or wrong. Do not publish, file, or rely on them until a licensed attorney has reviewed them, and Baden has approved publication.</div>
+  </header>
+  <main id="main">
+<h1 id="decidaily-privacy-policy">Decidaily Privacy Policy</h1>
+<p><strong>DRAFT for review by a licensed attorney. This is not legal advice.</strong> Updated December 16, 2026 for the Play closed beta.</p>
+<p>Updated December 16, 2026 after Engineering confirmed (release/vc1010): food logs, goals and weight stay on your phone and are not saved to our servers.</p>
+<p><strong>Effective date:</strong> December 18, 2026 &nbsp; <strong>Last updated:</strong> December 16, 2026</p>
+<p>Decidaily is offered only in the United States.</p>
+<p>This Privacy Policy explains how <strong>Baden Brewer</strong>, an individual operating the Decidaily app as a sole proprietor ("Decidaily", "we", "us"), collects, uses, shares and protects information when you use the Decidaily mobile app, the website at https://masterbrwr.github.io/decidaily-legal/, and related services (together, the "Service").</p>
+<p><strong>Who is responsible:</strong> Baden Brewer. Email: <a href="mailto:ft55nmh4@mail.grokbot.com">ft55nmh4@mail.grokbot.com</a>.</p>
+<!-- TODO mailing address pending from Baden -->
+
+<h2 id="1-summary">1. Summary</h2>
+<ul>
+<li><strong>Ages.</strong> Decidaily is a parent-supervised app for mixed ages. Before sign-in, the app asks an age question. Under 13 uses <strong>Kids Mode</strong>, 13 to 17 uses <strong>Teen Mode</strong>, and 18 and older are adults. Nothing is sent off the phone before the age question is answered.</li>
+<li><strong>Kids Mode</strong> works only on the phone: no account, no sign-in, no personal information sent to us, and no notifications.</li>
+<li>You don't need an account. Teens and adults can use Decidaily as a guest (data stays on the phone) or sign in. If you sign in, we keep your email address, your name and how you sign in. In the closed beta, signing up with email and password does not send a confirmation email, so please check your email address carefully. There is no automatic password reset; if you forget your password, email <a href="mailto:ft55nmh4@mail.grokbot.com">ft55nmh4@mail.grokbot.com</a> and we'll reset it by hand after checking that the account is yours.</li>
+<li>For signed-in teens and adults, settings, day plan, fridge list, grocery list and companion are backed up to our servers. <strong>Food logs, goals, weight and closet photos stay on your phone and are never saved to your account.</strong> Kids (under 13) and people who haven't answered the age question never sign in or sync.</li>
+<li>Photos you scan (fridge, plate or photo proof) and questions you ask in Ask for meals are sent to Cloudflare Workers AI to get a result. Before a photo leaves your phone it is resized and re-saved, and our server removes photo details such as location (EXIF) before sending it on. The photo itself is not stored. If you save the result, it goes into your food log. Photo AI and Ask for meals are off in Kids Mode.</li>
+<li><strong>Decidaily has no ads</strong> and doesn't sell personal information.</li>
+<li>Reminders are scheduled on your phone and are never offered in Kids Mode.</li>
+<li>You can export your data and delete it or your account in the app (Profile), or request deletion without the app at <a href="https://masterbrwr.github.io/decidaily-legal/delete-account/">https://masterbrwr.github.io/decidaily-legal/delete-account/</a>.</li>
+</ul>
+
+<h2 id="2-information-we-collect">2. Information we collect</h2>
+<h3 id="before-the-age-question">2.0 Before the age question</h3>
+<p>Onboarding can include a short quiz with fixed choices, choosing a companion and a sample day plan. All of this happens on your phone. Nothing leaves the device before the age question is answered: no sign-in, no subscription service, no analytics and no other network request. Quiz answers are not used for analytics, and for kids they stay on the phone.</p>
+<p>The app keeps only your age band (kid, teen or adult) and the month it moves to the next band, on your phone. It doesn't keep your birth month and year. For teens and adults who sign in, the age band may be saved on our servers to apply age rules.<!-- ENGINEERING: confirm. --></p>
+
+<h3 id="2-1-information-you-give-us">2.1 Information you give us (teens and adults who sign in)</h3>
+<table>
+<tr><th>Category</th><th>Examples</th><th>When</th></tr>
+<tr><td>Account information</td><td>Email address, first name, password (stored only as a one-way hash; we never store or see your password in readable form), account ID, sign-in session records (which can include IP address and browser or app details)</td><td>When you create an account or sign in. No confirmation email is sent in the closed beta</td></tr>
+<tr><td>Sign-in with Google (or Apple, if offered)</td><td>Your name and email address from that provider, plus sign-in tokens</td><td>Only if you choose that sign-in option</td></tr>
+<tr><td>Backup content</td><td>Settings, day plan and tasks, fridge list, grocery list, companion</td><td>When you sign in and use the app. Backed up to our database (Neon)</td></tr>
+<tr><td>Friends (optional, teens and adults only)</td><td>A display name you choose, your companion, and task and check-in rankings shared with friends you add. No chat</td><td>Only if you turn on Friends</td></tr>
+<tr><td>Photos</td><td>Photos of your fridge, pantry, groceries or plate, and photo-proof photos, that you take or choose</td><td>Only when you start a scan. Location and other photo details are removed, the photo is processed in memory, and it is not kept (Section 3)</td></tr>
+<tr><td>Usage and retry records</td><td>Short-lived records linked to your account ID that count daily scans and Ask for meals questions and stop a retried scan from being counted twice. They hold counts and markers, not your photos or questions</td><td>When a signed-in user uses scans or Ask for meals. Kept for a short time (the retry record for 24 hours)</td></tr>
+<tr><td>Health data consent record</td><td>Whether you agreed to the health data screen, the wording version and the date</td><td>Kept on your phone and, if you are signed in, with your account on our servers (so we only run scans after you agree). Deleted when you delete your account.</td></tr>
+<tr><td>Ask for meals</td><td>The question you type or say, and fridge item names only if you choose to include them</td><td>When you use Ask for meals. Processed and not stored (Section 3.2)</td></tr>
+<tr><td>Food searches</td><td>Food names you search for in the food log</td><td>When you search. Our server looks them up with Open Food Facts or USDA and doesn't store them<!-- ATTORNEY: confirm ephemeral treatment --></td></tr>
+<tr><td>Purchase information (when subscriptions are available)</td><td>Subscription status, product, trial status, renewal dates, a purchase identifier. We never receive your card details; Google Play processes payment</td><td>When subscriptions are available and you start a trial or subscribe. Not in the closed beta</td></tr>
+<tr><td>Support and deletion requests</td><td>What you send us by email</td><td>When you contact us</td></tr>
+</table>
+
+<h3 id="stays-on-your-phone">2.2 Information that stays on your phone</h3>
+<ul>
+<li><strong>Food logs, goals, macros, body details, weight and journal entries.</strong> These stay on your phone for everyone, including signed-in users, and are never synced or backed up to our servers. Our server removes them if they are ever sent in a backup.</li>
+<li><strong>Closet photos</strong> and closet items. Never synced. (Closet and outfit features are held back for the closed beta.)</li>
+<li><strong>Guest mode.</strong> If you use Decidaily as a guest, everything stays on your phone. If a teen or adult guest signs in, the app backs up tasks and other planner data to the account. Food logs and photos stay on the phone. If the same task is on the phone and in the account, the account's version is kept.</li>
+<li><strong>Kids Mode data</strong>, including quiz answers and the companion name (Section 9).</li>
+<li><strong>Reminders.</strong> If you turn on reminders, Decidaily schedules them on your phone. Nothing is sent to us. Reminders use Android's notification permission (POST_NOTIFICATIONS) and restart their schedule after the phone restarts (RECEIVE_BOOT_COMPLETED). Reminders are never offered to children under 13 or when the age isn't known. Teens are asked once and can say no.</li>
+<li><strong>Focus Mode data</strong> (Section 2.5). Focus Mode is held back for the closed beta.</li>
+<li>Your age band.</li>
+</ul>
+
+<h3 id="2-3-collected-automatically">2.3 Information collected automatically</h3>
+<table>
+<tr><th>Category</th><th>Examples</th><th>Why</th></tr>
+<tr><td>Session and security data</td><td>Sign-in session records and sign-in attempt counts</td><td>To keep you signed in, secure your account and limit repeated sign-in attempts</td></tr>
+<tr><td>Usage counts</td><td>How many scans or AI requests you use each day</td><td>To apply fair-use limits</td></tr>
+<tr><td>Server logs</td><td>Request time, path, status code, duration and a request ID. Our logger doesn't record IP addresses or request contents</td><td>To run, debug and secure the Service</td></tr>
+</table>
+<p>The app's own analytics events are not sent anywhere, and there is no crash-reporting SDK. Decidaily has no ads and doesn't collect an advertising ID. We don't collect contacts, call logs, SMS, files, microphone audio or location. If you use the microphone in Ask for meals, your phone's speech service turns speech into text and we receive only the text.</p>
+<p>Location permissions are blocked in the app. Closet weather is held back for the closed beta.</p>
+
+<h3 id="2-4-information-from-others">2.4 Information from others</h3>
+<p>If you sign in with Google (or Apple, if offered), we receive your name, email address and an account identifier. When subscriptions are available, we receive subscription status from Google Play through our subscription service provider, RevenueCat.</p>
+
+<h3 id="2-5-focus-mode-on-device-app-list-usage-access-and-overlay">2.5 Focus Mode (held back for the closed beta)</h3>
+<p>Focus Mode is <strong>not included in the closed beta</strong>. When it is offered, it will be optional and available only to teens and adults, never in Kids Mode or when the age is unknown.</p>
+<ul>
+<li>After you agree to an in-app disclosure, Decidaily reads the list of apps on your phone (names and icons) so you can choose which ones to take a break from.</li>
+<li>While a Focus session you started is running, Decidaily uses Android's Usage access to see which app is open, and "Display over other apps" only to show its own block screen.</li>
+<li>The app list, the apps you pick, usage checks and your <strong>Focus history stay on your phone</strong>. Focus history is kept for 30 days at most, is excluded from Android backup, and is never sent to our servers, shared, sold or used for ads.</li>
+<li>Phone and emergency calls, Messages, Maps, Settings and Google Play are never blocked.</li>
+</ul>
+
+<h2 id="3-how-photos-and-ai-work">3. How photos and AI work</h2>
+<p>Photo AI and Ask for meals are available to teens and adults only. They are off in Kids Mode.</p>
+<ol>
+<li>You take or choose a photo. The app resizes and re-saves it, which drops location and camera details, and sends it to our server over an encrypted connection. Our server removes any remaining photo details (EXIF, including GPS) before using it.</li>
+<li>Our server sends it to Cloudflare's AI service (Workers AI) with instructions to list what it sees. The photo is processed in memory. Neither we nor Cloudflare store it, and it isn't used to train AI.<!-- ATTORNEY: confirm Cloudflare zero retention and that AI Gateway logging and caching are off. --></li>
+<li>The AI's answer comes back to the app for you to review and correct before anything is saved.</li>
+</ol>
+<p>We don't keep AI text answers.<!-- ENGINEERING: confirm production AI routes use only Cloudflare Workers AI and never a fallback provider such as Gemini. --> If the AI service is busy, the request fails and isn't sent to another company. Please don't photograph people, faces, mail, documents, medications or anything else you don't want processed.</p>
+<h3 id="3-1-fridge-scan">3.1 Fridge scan</h3>
+<p>You take a photo of your fridge. It is sent to our server and then to Cloudflare Workers AI to list the items. Neither we nor Cloudflare store the photo. The item names stay on your phone unless you save them to your fridge list, which is then backed up like other fridge items.</p>
+<h3 id="3-2-ask-for-meals">3.2 Ask for meals</h3>
+<p>We send your question, plus fridge item names only if you choose to include them, to Cloudflare Workers AI to suggest meal ideas. We don't store or log the question or the reply. If you use the microphone, your phone's speech service turns speech into text and we receive only the text. Your question may include health-related details; we process it only to generate meal ideas (Section 11).<!-- ATTORNEY: confirm production doesn't log prompts or replies. --></p>
+<h3 id="3-3-focus-mode-photo-proof">3.3 Focus Mode photo proof (held back for the closed beta)</h3>
+<p>If photo proof is offered later, the photo is sent, with your consent each time, to Cloudflare Workers AI, processed in memory and not stored.</p>
+
+<h2 id="4-how-we-use-information">4. How we use information</h2>
+<ul>
+<li>To provide the Service: accounts, backup, scans, meal ideas, Ask for meals, food lookups and friends.</li>
+<li>To manage subscriptions when they are available.</li>
+<li>To secure the Service, prevent abuse and debug problems.</li>
+<li>To help with your account. In the closed beta, no confirmation or password reset emails are sent; password resets are done by hand by support after an ownership check. We send no marketing emails without your consent.</li>
+
+<li>To comply with law and enforce our Terms.</li>
+</ul>
+<p>Decidaily has no ads. We don't use your data for advertising, and we don't build advertising profiles.</p>
+
+<h2 id="5-how-we-share-information">5. How we share information</h2>
+<p>We don't sell personal information or share it for cross-context behavioral advertising, and Decidaily has no ads. We disclose information only to:</p>
+<table>
+<tr><th>Recipient</th><th>What they receive</th><th>Purpose</th></tr>
+<tr><td>Cloudflare, Inc.</td><td>App-server traffic, logs and traces</td><td>Hosting, networking, security, logging</td></tr>
+<tr><td>Cloudflare, Inc. (Workers AI)</td><td>Scan photos, photo-proof photos, Ask for meals questions and any fridge item names you include</td><td>Listing items, meal ideas, nutrition estimates, photo proof. Not stored</td></tr>
+<tr><td>Neon<!-- ATTORNEY: confirm legal name --></td><td>Account data (including email and the hashed password), sign-in sessions, backups (settings, day, fridge, grocery, companion), short-lived usage and retry records, usage counts</td><td>Database hosting</td></tr>
+<!-- Newly row removed: production deploys directly to Cloudflare; Newly receives no data (Engineering, Dec 16). -->
+<!-- Resend row removed: the closed beta sends no email (Engineering, Dec 16). Add back if email turns on. -->
+<tr><td>Open Food Facts and USDA FoodData Central</td><td>Food search terms sent from our server</td><td>Food and nutrition lookups</td></tr>
+<tr><td>Google (and Apple, if offered)</td><td>Sign-in information, if you use their sign-in</td><td>Authentication</td></tr>
+<tr><td>Google Play and RevenueCat, Inc. (when subscriptions are available; teens and adults only)</td><td>Purchase and subscription status, app user identifier</td><td>Processing and managing subscriptions</td></tr>
+<tr><td>Friends you add (optional)</td><td>Your chosen display name, companion and rankings</td><td>Friends features you turn on</td></tr>
+<tr><td>Legal and safety</td><td>As required by law, or to protect rights, safety and the Service</td><td>Compliance</td></tr>
+<tr><td>Business transfers</td><td>If we're involved in a merger, acquisition or sale of assets, subject to this Policy</td><td>Corporate transactions</td></tr>
+</table>
+<p>Our service providers may only use your information to provide services to us.<!-- ATTORNEY: confirm data processing agreements are in place. --></p>
+
+<h2 id="6-where-your-information-is-stored">6. Where your information is stored</h2>
+<p>Decidaily is offered only in the United States and is operated from the United States. Data on our servers is stored with our providers, primarily in the United States<!-- ATTORNEY: confirm regions for Cloudflare (including Workers AI) and Neon -->. Data on your phone is stored in the app's private storage, and sign-in tokens are kept in Android's secure storage. Decidaily turns off Android's app backup (allowBackup is off).</p>
+
+<h2 id="7-how-long-we-keep-information">7. How long we keep information</h2>
+<table>
+<tr><th>Data</th><th>Retention</th></tr>
+<tr><td>Account and backup (settings, day, fridge, grocery, companion)</td><td>Until you delete it or delete your account</td></tr>
+<tr><td>Short-lived usage and retry records (scan and Ask for meals counts, retry markers)</td><td>A short time (retry markers 24 hours), or until you delete your data or account</td></tr>
+<tr><td>Sign-in sessions</td><td>Until they expire or you sign out or delete your account<!-- ENGINEERING TO CONFIRM: session length --></td></tr>
+<tr><td>Daily usage counts</td><td>Until you delete your data or account<!-- ATTORNEY: or a shorter period --></td></tr>
+<tr><td>Photos, Ask for meals questions and replies, AI answers</td><td>Not stored by us or by Cloudflare<!-- ATTORNEY: confirm --></td></tr>
+<tr><td>Server logs</td><td>Only as long as needed for that purpose, then deleted <!-- ATTORNEY: set the server log retention period --></td></tr>
+<tr><td>Data on your phone (food logs, weight, closet, guest, Kids Mode, reminders)</td><td>Until you delete it in the app or uninstall</td></tr>
+<tr><td>Focus history (when Focus is offered)</td><td>On your phone only, 30 days at most, excluded from backup</td></tr>
+<tr><td>De-identified record of Terms acceptance after account deletion (kept as a coded (HMAC) value that can't be read back to your account)</td><td>3 years <!-- ATTORNEY: confirm 3 years --></td></tr>
+<tr><td>Purchase records (when subscriptions are available)</td><td>As long as needed for tax, accounting and legal obligations <!-- ATTORNEY: set the retention period --></td></tr>
+<tr><td>Support and deletion emails</td><td>Only as long as needed for that purpose, then deleted <!-- ATTORNEY: set the retention period --></td></tr>
+</table>
+
+<h2 id="8-your-choices-and-rights">8. Your choices and rights</h2>
+<p><strong>In the app (Profile):</strong> edit your name and settings; <strong>Export my data</strong> (a file of the data on your phone); <strong>Delete all my data</strong> (erases your data from the phone, your backup on our servers and your usage and retry records, and keeps your account); <strong>Delete my account</strong> (erases app data on your phone and, from our servers, your account backup, XP progress, usage and retry records, game records, subscription entitlement records, age band, policy acceptance records, referral records, premium gift records linked to your email (deleting your account also deletes any gift or referral grant tied to your email), and your account itself, including your email and password hash). You can also withdraw health data consent in Profile &gt; Your health data.</p>
+<p><strong>Without the app:</strong> request deletion at <a href="https://masterbrwr.github.io/decidaily-legal/delete-account/">https://masterbrwr.github.io/decidaily-legal/delete-account/</a> or by emailing <a href="mailto:ft55nmh4@mail.grokbot.com">ft55nmh4@mail.grokbot.com</a>. You don't need to log in.</p>
+<p>What deletion doesn't immediately remove: server logs until they expire (Section 7); records we must keep by law; and a de-identified acceptance record<!-- ATTORNEY: confirm -->.</p>
+<p>You can turn permissions such as camera and notifications off at any time in Android Settings.</p>
+
+<h3 id="us-state-privacy-rights">US state privacy rights</h3>
+<p>We don't sell personal information or share it for cross-context behavioral (targeted) advertising. Depending on where you live (for example under the California CCPA/CPRA, the Utah Consumer Privacy Act, and similar laws in Colorado, Connecticut, Virginia, Oregon, Texas and other states), you may have the right to know or access the personal information we have about you; correct it; delete it; get a portable copy; opt out of sale, sharing for targeted advertising and profiling (we don't do these); and limit use of sensitive personal information (we only use it to provide the Service). You can appeal a decision by replying to our response. We won't discriminate against you for exercising your rights. To make a request, email <a href="mailto:ft55nmh4@mail.grokbot.com">ft55nmh4@mail.grokbot.com</a>. We'll verify your identity by confirming control of your account email. An authorized agent may submit a request with your signed permission.<!-- ATTORNEY: confirm state-law applicability thresholds. --></p>
+<p><strong>California notice at collection:</strong> the categories we collect are identifiers (email, name, account ID); customer records (account information); commercial information (subscription status, when subscriptions are available); internet or network activity (server logs, usage counts); audio/visual information (photos you scan, processed and not stored); and health-related information (fridge and grocery items and meal questions that can reveal diet, and meal photos, which are processed and not stored). Sensitive personal information: account log-in credentials, and possibly consumer health data. We collect these for the purposes in Section 4, keep them as described in Section 7, and don't sell or share them.</p>
+
+<h2 id="9-children">9. Children, Kids Mode and parents</h2>
+<p>Decidaily is designed as a parent-supervised app that people of different ages may use. It asks an age question before sign-in. We keep only the age band, not a birthdate.</p>
+<h3 id="kids-mode">10.1 Kids Mode (under 13)</h3>
+<ul>
+<li>Kids Mode has <strong>no account and no sign-in</strong>. Everything a child does in Kids Mode stays on the phone.</li>
+<li>We don't ask children for personal information, and we don't collect it from them. Kids' quiz answers and companion name stay on the phone.</li>
+<li>Kids Mode sends no analytics, and the subscription service (RevenueCat) is never started in Kids Mode.</li>
+<li>Kids Mode has <strong>no notifications or reminders</strong>.</li>
+<li>Photo AI, Ask for meals, friends, Focus Mode and purchases are off in Kids Mode.</li>
+<li>When a child looks up a food, the app uses an anonymous lookup through our server. It needs no sign-in, carries no account or device ID, and our server doesn't store or log it.<!-- ATTORNEY: Cloudflare's network may keep edge logs that include an IP address and the search; confirm this is compatible with "no personal information". --></li>
+<li>Parents can delete a child's Kids Mode data on the phone with Profile &gt; Delete all my data, or by uninstalling the app. "Delete all my data" keeps the age band on the phone, so the age question isn't asked again.</li>
+</ul>
+<h3 id="teen-mode">10.2 Teen Mode (13 to 17)</h3>
+<p>Teens (13 to 17) can sign in with email and password and use photo scans only if they agree to the health data screen, the same as adults. Teens' food logs stay on their phone. The consumer health data rules in Washington and similar states apply to teens too<!-- ATTORNEY: confirm whether a teen can give this consent alone or a parent should agree -->. Teens can use guest mode or sign in. Friends are off by default. Reminders are optional and asked once. Photo AI and Ask for meals are available. Teens should review these policies with a parent or guardian. When subscriptions are available, purchases go through Google Play, and Family Link may ask a parent to approve.</p>
+<h3 id="parents">10.3 Parents' rights</h3>
+<p>If you believe a child under 13 has given us personal information, contact <a href="mailto:ft55nmh4@mail.grokbot.com">ft55nmh4@mail.grokbot.com</a> and we'll delete it. If a signed-in user turns out to be under 13, we delete the server account and its data. Parents can ask us questions about Kids Mode at <a href="mailto:ft55nmh4@mail.grokbot.com">ft55nmh4@mail.grokbot.com</a>.<!-- ATTORNEY: confirm the COPPA mixed-audience analysis and whether the app is "directed to children". --></p>
+
+<h2 id="10-security">10. Security</h2>
+<p>We use encryption in transit (HTTPS), hashed passwords, secure on-device storage for sign-in tokens, access controls and rate limits. No method is 100% secure.</p>
+
+<span id="health-connect"></span><h2 id="11-health-data-consumer-health-data-privacy-policy-and-health-connect">11. Health data</h2>
+<p>See our separate <a href="../consumer-health-data-server-on/">Consumer Health Data Privacy Policy</a>, which is part of this Policy. In short: before we collect food or nutrition info, we ask for your consent on a health data screen; food logs, goals and weight stay on your phone; fridge and grocery items and Ask for meals questions can reveal health details and are used only to provide the features you ask for; we don't sell health data or use it for ads. Health Connect and workout logs are held back for the closed beta.<!-- ATTORNEY: confirm consumer health data consent flows. --></p>
+
+<h2 id="12-data-breaches">12. Data breaches</h2>
+<p>If a security incident affects your personal information, we'll notify the authorities and you where the law requires, including under the FTC Health Breach Notification Rule where it applies.<!-- ATTORNEY: confirm. --></p>
+
+<h2 id="13-changes">13. Changes</h2>
+<p>We'll post any update here and change the "Last updated" date. If a change is material, we'll tell you in the app before it takes effect, and where the law requires it we'll ask for your consent.</p>
+
+<h2 id="14-contact">14. Contact</h2>
+<p>Baden Brewer (Decidaily). Contact us by email: <a href="mailto:ft55nmh4@mail.grokbot.com">ft55nmh4@mail.grokbot.com</a>.</p>
+<p><em>DRAFT for review by a licensed attorney. This is not legal advice.</em></p>
+  </main>
+  <footer>
+    <p>Operator: Baden Brewer. Public contact: <a href="mailto:ft55nmh4@mail.grokbot.com">ft55nmh4@mail.grokbot.com</a>.</p>
+    <p>DRAFT for review by a licensed attorney. This is not legal advice. These pages are prepared for GitHub Pages at masterbrwr.github.io/decidaily-legal. They are not live until Baden approves publication.</p>
+  </footer>
+</body>
+</html>
+
+<!-- DRAFT for review by a licensed attorney. Not legal advice. -->
