@@ -19,11 +19,12 @@
       <a href="../delete-account/">Delete account</a>
       <a href="../terms/">Terms</a>
     </nav>
-    <div class="banner">DRAFT FOR REVIEW BY A LICENSED ATTORNEY. THIS IS NOT LEGAL ADVICE. These pages may be incomplete or wrong. Do not publish, file, or rely on them until a licensed attorney has reviewed them, and Baden has approved publication.</div>
+    <!-- Internal: draft for licensed attorney review; not legal advice. Keep this note off the visible page. -->
+    <div class="banner">Beta version. Last updated December 16, 2026.</div>
   </header>
   <main id="main">
 <h1 id="decidaily-privacy-policy">Decidaily Privacy Policy</h1>
-<p><strong>DRAFT for review by a licensed attorney. This is not legal advice.</strong> Updated December 16, 2026 for the Play closed beta.</p>
+<p>Updated December 16, 2026 for the Play closed beta.</p>
 <p>Updated December 16, 2026 after Engineering confirmed (release/vc1010): food logs, goals and weight stay on your phone and are not saved to our servers.</p>
 <p><strong>Effective date:</strong> December 18, 2026 &nbsp; <strong>Last updated:</strong> December 16, 2026</p>
 <p>Decidaily is offered only in the United States.</p>
@@ -58,11 +59,12 @@
 <tr><td>Photos</td><td>Photos of your fridge, pantry, groceries or plate, and photo-proof photos, that you take or choose</td><td>Only when you start a scan. Location and other photo details are removed, the photo is processed in memory, and it is not kept (Section 3)</td></tr>
 <tr><td>Usage and retry records</td><td>Short-lived records linked to your account ID that count daily scans and Ask for meals questions and stop a retried scan from being counted twice. They hold counts and markers, not your photos or questions</td><td>When a signed-in user uses scans or Ask for meals. Kept for a short time (the retry record for 24 hours)</td></tr>
 <tr><td>Health data consent record</td><td>Whether you agreed to the health data screen, the wording version and the date</td><td>Kept on your phone and, if you are signed in, with your account on our servers (so we only run scans after you agree). Deleted when you delete your account.</td></tr>
-<tr><td>Ask for meals</td><td>The question you type or say, and fridge item names only if you choose to include them</td><td>When you use Ask for meals. Processed and not stored (Section 3.2)</td></tr>
+<tr><td>Ask for meals</td><td>The question you type or say, and fridge item names only if you choose to include them</td><td>When you use Ask for meals. Processed and not stored, unless you report the answer (Section 3.2)</td></tr>
 <tr><td>Food searches</td><td>Food names you search for in the food log</td><td>When you search. Our server looks them up with Open Food Facts or USDA and doesn't store them<!-- ATTORNEY: confirm ephemeral treatment --></td></tr>
 <tr><td>Purchase information (when subscriptions are available)</td><td>Subscription status, product, trial status, renewal dates, a purchase identifier. We never receive your card details; Google Play processes payment</td><td>When subscriptions are available and you start a trial or subscribe. Not in the closed beta</td></tr>
 <tr><td>Support and deletion requests</td><td>What you send us by email</td><td>When you contact us</td></tr>
 </table>
+<p><strong>AI result reports (teens and adults only).</strong> If you tap "Report this result" on a meal photo estimate, an Ask for meals answer or fridge-scan meal ideas, we receive which result it was, which feature made it, the reason you pick, any note you add (up to 500 characters), the text of the AI result as you saw it, the AI model and the time. This is linked to your account. We never receive the photo. Reporting is optional. Please don't put personal or health details in a note. We use reports only to review and improve AI results. We keep them for up to 90 days, then delete them. They are also deleted when you delete your data or your account.<!-- DRAFT Dec 16, 2026 for "Report this result" (feat/ai-report). Needs Baden's OK before publishing. ATTORNEY: confirm. --></p>
 
 <h3 id="stays-on-your-phone">2.2 Information that stays on your phone</h3>
 <ul>
@@ -104,11 +106,11 @@
 <li>Our server sends it to Cloudflare's AI service (Workers AI) with instructions to list what it sees. The photo is processed in memory. Neither we nor Cloudflare store it, and it isn't used to train AI.<!-- ATTORNEY: confirm Cloudflare zero retention and that AI Gateway logging and caching are off. --></li>
 <li>The AI's answer comes back to the app for you to review and correct before anything is saved.</li>
 </ol>
-<p>We don't keep AI text answers.<!-- ENGINEERING: confirm production AI routes use only Cloudflare Workers AI and never a fallback provider such as Gemini. --> If the AI service is busy, the request fails and isn't sent to another company. Please don't photograph people, faces, mail, documents, medications or anything else you don't want processed.</p>
+<p>We don't keep AI text answers, unless you report a result (Section 2.1).<!-- ENGINEERING: confirm production AI routes use only Cloudflare Workers AI and never a fallback provider such as Gemini. --> If the AI service is busy, the request fails and isn't sent to another company. Please don't photograph people, faces, mail, documents, medications or anything else you don't want processed.</p>
 <h3 id="3-1-fridge-scan">3.1 Fridge scan</h3>
 <p>You take a photo of your fridge. It is sent to our server and then to Cloudflare Workers AI to list the items. Neither we nor Cloudflare store the photo. The item names stay on your phone unless you save them to your fridge list, which is then backed up like other fridge items.</p>
 <h3 id="3-2-ask-for-meals">3.2 Ask for meals</h3>
-<p>We send your question, plus fridge item names only if you choose to include them, to Cloudflare Workers AI to suggest meal ideas. We don't store or log the question or the reply. If you use the microphone, your phone's speech service turns speech into text and we receive only the text. Your question may include health-related details; we process it only to generate meal ideas (Section 11).<!-- ATTORNEY: confirm production doesn't log prompts or replies. --></p>
+<p>We send your question, plus fridge item names only if you choose to include them, to Cloudflare Workers AI to suggest meal ideas. We don't store or log the question or the reply, unless you report the answer (Section 2.1). If you use the microphone, your phone's speech service turns speech into text and we receive only the text. Your question may include health-related details; we process it only to generate meal ideas (Section 11).<!-- ATTORNEY: confirm production doesn't log prompts or replies. --></p>
 <h3 id="3-3-focus-mode-photo-proof">3.3 Focus Mode photo proof (held back for the closed beta)</h3>
 <p>If photo proof is offered later, the photo is sent, with your consent each time, to Cloudflare Workers AI, processed in memory and not stored.</p>
 
@@ -129,7 +131,7 @@
 <tr><th>Recipient</th><th>What they receive</th><th>Purpose</th></tr>
 <tr><td>Cloudflare, Inc.</td><td>App-server traffic, logs and traces</td><td>Hosting, networking, security, logging</td></tr>
 <tr><td>Cloudflare, Inc. (Workers AI)</td><td>Scan photos, photo-proof photos, Ask for meals questions and any fridge item names you include</td><td>Listing items, meal ideas, nutrition estimates, photo proof. Not stored</td></tr>
-<tr><td>Neon<!-- ATTORNEY: confirm legal name --></td><td>Account data (including email and the hashed password), sign-in sessions, backups (settings, day, fridge, grocery, companion), short-lived usage and retry records, usage counts</td><td>Database hosting</td></tr>
+<tr><td>Neon<!-- ATTORNEY: confirm legal name --></td><td>Account data (including email and the hashed password), sign-in sessions, backups (settings, day, fridge, grocery, companion), short-lived usage and retry records, usage counts, AI result reports</td><td>Database hosting</td></tr>
 <!-- Newly row removed: production deploys directly to Cloudflare; Newly receives no data (Engineering, Dec 16). -->
 <!-- Resend row removed: the closed beta sends no email (Engineering, Dec 16). Add back if email turns on. -->
 <tr><td>Open Food Facts and USDA FoodData Central</td><td>Food search terms sent from our server</td><td>Food and nutrition lookups</td></tr>
@@ -151,7 +153,9 @@
 <tr><td>Short-lived usage and retry records (scan and Ask for meals counts, retry markers)</td><td>A short time (retry markers 24 hours), or until you delete your data or account</td></tr>
 <tr><td>Sign-in sessions</td><td>Until they expire or you sign out or delete your account<!-- ENGINEERING TO CONFIRM: session length --></td></tr>
 <tr><td>Daily usage counts</td><td>Until you delete your data or account<!-- ATTORNEY: or a shorter period --></td></tr>
-<tr><td>Photos, Ask for meals questions and replies, AI answers</td><td>Not stored by us or by Cloudflare<!-- ATTORNEY: confirm --></td></tr>
+<tr><td>Photos, Ask for meals questions and replies, AI answers</td><td>Not stored by us or by Cloudflare, except an AI result you choose to report (see the next row)<!-- ATTORNEY: confirm --></td></tr>
+<tr><td>Safety reports filed against a deleted account (de-identified: deleted account ID removed; reason and date only)</td><td>Up to 1 year, then deleted<!-- ATTORNEY: confirm 1 year --></td></tr>
+<tr><td>AI result reports (result, reason, optional note, AI result text)</td><td>Up to 90 days, then deleted, or sooner if you delete your data or your account</td></tr>
 <tr><td>Server logs</td><td>Only as long as needed for that purpose, then deleted <!-- ATTORNEY: set the server log retention period --></td></tr>
 <tr><td>Data on your phone (food logs, weight, closet, guest, Kids Mode, reminders)</td><td>Until you delete it in the app or uninstall</td></tr>
 <tr><td>Focus history (when Focus is offered)</td><td>On your phone only, 30 days at most, excluded from backup</td></tr>
@@ -161,7 +165,7 @@
 </table>
 
 <h2 id="8-your-choices-and-rights">8. Your choices and rights</h2>
-<p><strong>In the app (Profile):</strong> edit your name and settings; <strong>Export my data</strong> (a file of the data on your phone); <strong>Delete all my data</strong> (erases your data from the phone, your backup on our servers and your usage and retry records, and keeps your account); <strong>Delete my account</strong> (erases app data on your phone and, from our servers, your account backup, XP progress, usage and retry records, game records, subscription entitlement records, age band, policy acceptance records, referral records, premium gift records linked to your email (deleting your account also deletes any gift or referral grant tied to your email), and your account itself, including your email and password hash). You can also withdraw health data consent in Profile &gt; Your health data.</p>
+<p><strong>In the app (Profile):</strong> edit your name and settings; <strong>Export my data</strong> (a file of the data on your phone); <strong>Delete all my data</strong> (erases your data from the phone, your backup on our servers, your usage and retry records and your AI result reports, and keeps your account); <strong>Delete my account</strong> (erases app data on your phone and, from our servers, your account backup, XP progress, usage and retry records, game records, subscription entitlement records, age band, policy acceptance records, referral records, premium gift records linked to your email (deleting your account also deletes any gift or referral grant tied to your email), and your account itself, including your email and password hash). You can also withdraw health data consent in Profile &gt; Your health data.</p>
 <p><strong>Without the app:</strong> request deletion at <a href="https://masterbrwr.github.io/decidaily-legal/delete-account/">https://masterbrwr.github.io/decidaily-legal/delete-account/</a> or by emailing <a href="mailto:ft55nmh4@mail.grokbot.com">ft55nmh4@mail.grokbot.com</a>. You don't need to log in.</p>
 <p>What deletion doesn't immediately remove: server logs until they expire (Section 7); records we must keep by law; and a de-identified acceptance record<!-- ATTORNEY: confirm -->.</p>
 <p>You can turn permissions such as camera and notifications off at any time in Android Settings.</p>
@@ -201,11 +205,11 @@
 
 <h2 id="14-contact">14. Contact</h2>
 <p>Baden Brewer (Decidaily). Contact us by email: <a href="mailto:ft55nmh4@mail.grokbot.com">ft55nmh4@mail.grokbot.com</a>.</p>
-<p><em>DRAFT for review by a licensed attorney. This is not legal advice.</em></p>
+
   </main>
   <footer>
     <p>Operator: Baden Brewer. Public contact: <a href="mailto:ft55nmh4@mail.grokbot.com">ft55nmh4@mail.grokbot.com</a>.</p>
-    <p>DRAFT for review by a licensed attorney. This is not legal advice. These pages are prepared for GitHub Pages at masterbrwr.github.io/decidaily-legal. They are not live until Baden approves publication.</p>
+    <p>Decidaily legal pages. Questions: <a href="mailto:ft55nmh4@mail.grokbot.com">ft55nmh4@mail.grokbot.com</a></p>
   </footer>
 </body>
 </html>

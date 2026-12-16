@@ -19,12 +19,12 @@
       <a href="../delete-account/">Delete account</a>
       <a href="../terms/">Terms</a>
     </nav>
-    <div class="banner">DRAFT FOR REVIEW BY A LICENSED ATTORNEY. THIS IS NOT LEGAL ADVICE. These pages may be incomplete or wrong. Do not publish, file, or rely on them until a licensed attorney has reviewed them, and Baden has approved publication.</div>
+    <!-- Internal: draft for licensed attorney review; not legal advice. Keep this note off the visible page. -->
+    <div class="banner">Beta version. Last updated December 16, 2026.</div>
   </header>
   <main id="main">
 <!-- DRAFT for review by a licensed attorney. Not legal advice. Updated Dec 16, 2026 for the Dec 18 Play closed beta. -->
 <h1 id="consumer-health-data-privacy-policy">Consumer Health Data Privacy Policy</h1>
-<p><strong>DRAFT for review by a licensed attorney. This is not legal advice.</strong></p>
 <p>Updated December 16, 2026 after Engineering confirmed (release/vc1010): food logs, goals and weight stay on your phone and are not saved to our servers.</p>
 <p><strong>Last updated:</strong> December 16, 2026</p>
 <p>Decidaily is offered only in the United States.</p>
@@ -38,6 +38,7 @@
 <li>Your food log, goals, macros, body details, weight and journal entries stay on your phone and aren't sent to us or backed up, whether or not you are signed in. The app processes them on your phone, so this section still describes them.</li>
 <li>Estimates the AI makes from photos or descriptions you choose to send (teens and adults only; photo AI and Ask for meals are off in Kids Mode). Photos are resized on your phone and stripped of location and other details (EXIF) on our server, sent to Cloudflare Workers AI, and not kept. If you save a scan result, it becomes a food log entry.</li>
 <li>Inferences from these, such as daily totals.</li>
+<li>AI result reports (teens and adults only): if you report a meal photo estimate, an Ask for meals answer or fridge-scan meal ideas, we keep the AI result text and any note you add, which can include health-related details. Please don't put personal or health details in a note. We never receive the photo. Reports are kept up to 90 days, then deleted, and are deleted when you delete your data or your account.<!-- DRAFT Dec 16, 2026. Needs Baden's OK before publishing. ATTORNEY: confirm. --></li>
 <li>Workout logs and Health Connect aren't offered in the closed beta.</li>
 </ul></li>
 <li><strong>Kids Mode (under 13):</strong> food lookups in Kids Mode are anonymous and not logged by our app. Kids Mode data stays on the phone.<!-- ATTORNEY: confirm Cloudflare edge logs don't change this. --></li>
@@ -46,7 +47,7 @@
 <li><strong>Purposes:</strong> only to provide the features you ask for: logs, daily totals, recipe and meal ideas, and your day plan. Also to keep the service secure, and to comply with law.</li>
 <li><strong>Who we share it with:</strong>
 <ul>
-<li>Only processors acting on our instructions: Cloudflare, Inc. (hosting and, for photos and text you send for AI features, Workers AI) and Neon (database for accounts, account backups and the short-lived usage records).</li>
+<li>Only processors acting on our instructions: Cloudflare, Inc. (hosting and, for photos and text you send for AI features, Workers AI) and Neon (database for accounts, account backups, the short-lived usage records and AI result reports).</li>
 <li>Allergens go to the AI provider only if you turn on the allergen option, if offered; you can turn it off any time.</li>
 <li><strong>We don't send food logs, goals, weight or activity to the AI provider</strong>, unless you choose to send a photo or description for an estimate.<!-- CHANGE ONLY WITH A NEW, SEPARATE OPT-IN --></li>
 <li><strong>Decidaily has no ads.</strong> We don't send consumer health data to analytics or advertising services.</li>
@@ -54,8 +55,8 @@
 <li>We don't sell it, and we don't share it with third parties for their own purposes.</li>
 </ul></li>
 <li><strong>Consent:</strong> Before your first food log, quick add, photo scan or Ask for meals question, the app shows a "Your food and health info" screen to teens and adults. It explains what we collect, why, and where it goes, links this policy, and offers two buttons of equal weight: "Yes, I agree" and "Not now". Unless you choose "Yes, I agree", food logging and photo scans stay off. Your food log stays on your phone either way. "Not now" leaves the planner and the rest of the app working. You can withdraw consent at any time in Profile &gt; Your health data; if you withdraw, food logging and photo scans turn off, and you can delete the food data on your phone.<!-- ATTORNEY: confirm this meets MHMDA's separate consent to collect and consent to share, and that photo processing by Cloudflare Workers AI is covered. --></li>
-<li><strong>Retention:</strong> Your food log stays on your phone until you delete it or uninstall. Meal photos and Ask for meals questions are processed and not kept. Short-lived usage and retry records are kept for a short time (retry markers 24 hours). If you delete your account, your policy acceptance record is kept only as a de-identified coded (HMAC) value for 3 years, then deleted.<!-- ATTORNEY: confirm 3 years --></li>
-<li><strong>Deletion:</strong> Profile &gt; Delete all my data erases your data on the phone, your account backup and your usage and retry records, and keeps your account. Profile &gt; Delete my account also erases your account, including your email and password hash, XP progress, game records, subscription entitlement records, age band, policy acceptance records (kept only as a de-identified coded value), referral records and premium gift records linked to your email. You can also ask without the app at <a href="../delete-account/">our deletion page</a> or by emailing <a href="mailto:ft55nmh4@mail.grokbot.com">ft55nmh4@mail.grokbot.com</a>.</li>
+<li><strong>Retention:</strong> Your food log stays on your phone until you delete it or uninstall. Meal photos and Ask for meals questions are processed and not kept, unless you report an AI result; reports are kept up to 90 days, then deleted. Short-lived usage and retry records are kept for a short time (retry markers 24 hours). If you delete your account, your policy acceptance record is kept only as a de-identified coded (HMAC) value for 3 years, then deleted.<!-- ATTORNEY: confirm 3 years --></li>
+<li><strong>Deletion:</strong> Profile &gt; Delete all my data erases your data on the phone, your account backup, your usage and retry records and your AI result reports, and keeps your account. Profile &gt; Delete my account also erases your account, including your email and password hash, XP progress, game records, subscription entitlement records, age band, policy acceptance records (kept only as a de-identified coded value), referral records and premium gift records linked to your email. You can also ask without the app at <a href="../delete-account/">our deletion page</a> or by emailing <a href="mailto:ft55nmh4@mail.grokbot.com">ft55nmh4@mail.grokbot.com</a>.</li>
 <li><strong>Teens (13 to 17):</strong> Teens see the same health data screen and must agree before food logging or photo scans. Teens should review this with a parent or guardian. Kids (under 13) and people who haven't answered the age question never sign in, never use photo scans, and their food data stays on the phone.<!-- ATTORNEY: confirm whether a teen can consent alone under MHMDA, Nevada and Connecticut law. --></li>
 <li><strong>Location:</strong> we don't use geofencing around health care facilities, or anywhere else.</li>
 <li><strong>Your rights:</strong>
@@ -71,7 +72,7 @@
   </main>
   <footer>
     <p>Operator: Baden Brewer. Public contact: <a href="mailto:ft55nmh4@mail.grokbot.com">ft55nmh4@mail.grokbot.com</a>.</p>
-    <p>DRAFT for review by a licensed attorney. This is not legal advice. These pages are prepared for GitHub Pages at masterbrwr.github.io/decidaily-legal. They are not live until Baden approves publication.</p>
+    <p>Decidaily legal pages. Questions: <a href="mailto:ft55nmh4@mail.grokbot.com">ft55nmh4@mail.grokbot.com</a></p>
   </footer>
 </body>
 </html>

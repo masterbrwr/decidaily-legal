@@ -18,12 +18,12 @@
       <a aria-current="page" href="../delete-account/">Delete account</a>
       <a href="../terms/">Terms</a>
     </nav>
-    <div class="banner">DRAFT FOR REVIEW BY A LICENSED ATTORNEY. THIS IS NOT LEGAL ADVICE. These pages may be incomplete or wrong. Do not publish, file, or rely on them until a licensed attorney has reviewed them, and Baden has approved publication.</div>
+    <!-- Internal: draft for licensed attorney review; not legal advice. Keep this note off the visible page. -->
+    <div class="banner">Beta version. Last updated December 16, 2026.</div>
   </header>
   <main id="main">
 <!-- DRAFT for review by a licensed attorney. Not legal advice. Updated Dec 16, 2026 for the Dec 18 Play closed beta. -->
 <h1 id="delete-your-account">Delete your account or data</h1>
-<p><strong>DRAFT for review by a licensed attorney. This is not legal advice.</strong></p>
 <p><strong>Last updated:</strong> December 16, 2026</p>
 <p>Decidaily is offered only in the United States.</p>
 <p>You can delete your Decidaily account and the data we hold for it, or ask us to delete your data and keep your account. Deletion can't be undone. You don't need to sign in or install the app to ask us by email.</p>
@@ -49,12 +49,13 @@
 <p><strong>Timeframe:</strong> we confirm we received your request within 2 business days and complete it within 30 days of confirming it's you. We'll email you when it's done.</p>
 
 <h2 id="what-gets-deleted">3. What gets deleted, and what may be kept</h2>
-<p><strong>Deleted:</strong> your account and sign-in details (email, name, password hash, sign-in provider link); your backup (settings, day plan and tasks, fridge and grocery lists, companion); daily usage counts; your friends profile, display name and friends links; and your saved age band on our servers.</p>
+<p><strong>Deleted:</strong> your account and sign-in details (email, name, password hash, sign-in provider link); your backup (settings, day plan and tasks, fridge and grocery lists, companion); daily usage counts; your friends profile, display name and friends links; your AI result reports; and your saved age band on our servers.</p>
 <p><strong>Not on our servers:</strong> food logs, goals, weight, body details, journal entries, photos, closet items, reminders, Focus history, guest data and Kids Mode data stay on your phone only. To remove them, use Delete all my data or uninstall the app. Scan photos and Ask for meals questions are processed by Cloudflare Workers AI and aren't stored by us or by Cloudflare.</p>
 <p><strong>May be kept:</strong></p>
 <ul>
 <li>server logs (request time, path, status, duration and a request ID; no request body), until they expire;<!-- ATTORNEY: set the log retention period --></li>
 <li>a de-identified record that the Terms and Privacy Policy were accepted (a hashed ID, versions and dates), kept for 3 years, then deleted;<!-- ATTORNEY: confirm 3 years --></li>
+<li>de-identified safety reports filed against an account (the deleted account's ID is removed; only the reason and date are kept for safety and abuse prevention), kept for up to 1 year, then deleted;<!-- ATTORNEY: confirm 1 year --></li>
 <li>records we must keep by law, such as purchase records held by Google Play<!-- ATTORNEY: confirm -->;</li>
 <li>anything in your own Google account's Android backup, which you control.</li>
 </ul>
@@ -67,7 +68,7 @@
   </main>
   <footer>
     <p>Operator: Baden Brewer. Public contact: <a href="mailto:ft55nmh4@mail.grokbot.com">ft55nmh4@mail.grokbot.com</a>.</p>
-    <p>DRAFT for review by a licensed attorney. This is not legal advice. These pages are prepared for GitHub Pages at masterbrwr.github.io/decidaily-legal. They are not live until Baden approves publication.</p>
+    <p>Decidaily legal pages. Questions: <a href="mailto:ft55nmh4@mail.grokbot.com">ft55nmh4@mail.grokbot.com</a></p>
   </footer>
 </body>
 </html>
